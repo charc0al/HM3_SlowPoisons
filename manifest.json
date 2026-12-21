@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-  "version": "1.1.1",
+  "version": "0.2.0",
   "id": "Charc0al.SlowPoisons",
   "name": "Slow Poisons",
   "description": "Optionally delays the effects of lethal, sedative, and/or emetic poisons. Can select which types of poison this applies to.",
@@ -37,7 +37,7 @@
       ]
     }
   ],
-  "updateCheck": "https://github.com/charc0al/HM3_SlowPoison/releases/latest/download/updates.json",
+  "updateCheck": "https://github.com/charc0al/HM3_SlowPoisons/releases/latest/download/updates.json",
   "dependencies": [
     {
       "runtimeID": "00DAFC96820324EF",
