@@ -1,9 +1,51 @@
 {
-	"$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-	"version": "0.1.0",
-	"id": "YourPreferredAlias.AnIDForTheMod",
-	"name": "Test Mod",
-	"description": "A truly amazing mod",
-	"authors": ["Your Preferred Alias"],
-	"frameworkVersion": "2.25.1"
+  "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
+  "version": "1.1.1",
+  "id": "Charc0al.SlowPoisons",
+  "name": "Slow Poisons",
+  "description": "Delays the effects of various poisons on NPCs. Can select which types of poison this applies to.",
+  "authors": [
+    "Charc0al"
+  ],
+  "frameworkVersion": "2.25.1",
+  "options": [
+    {
+      "name": "Lethal",
+      "tooltip": "30 second delay for lethal poisons",
+      "type": "checkbox",
+      "enabledByDefault": true,
+      "contentFolders": [
+        "content/lethal"
+      ]
+    },
+    {
+      "name": "Emetic",
+      "tooltip": "30 second delay for emetic poisons",
+      "type": "checkbox",
+      "enabledByDefault": true,
+      "contentFolders": [
+        "content/emetic"
+      ]
+    },
+    {
+      "name": "Sedative",
+      "tooltip": "30 second delay for sedative poisons",
+      "type": "checkbox",
+      "enabledByDefault": true,
+      "contentFolders": [
+        "content/sedative"
+      ]
+    }
+  ],
+  "updateCheck": "https://github.com/charc0al/HM3_SlowPoison/releases/latest/download/updates.json",
+  "dependencies": [
+    {
+      "runtimeID": "00DAFC96820324EF",
+      "toChunk": 0,
+      "portFromChunk1": true
+    }
+  ],
+  "contentFolders": [
+    "content/main"
+  ]
 }

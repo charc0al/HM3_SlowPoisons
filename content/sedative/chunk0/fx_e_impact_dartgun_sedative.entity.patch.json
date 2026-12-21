@@ -1,0 +1,48 @@
+{
+	"tempHash": "005839B965AD5E29",
+	"tbluHash": "0027D3EF18327DD1",
+	"patch": [
+		{
+			"SubEntityOperation": [
+				"47b8d4dc2c8b5887",
+				{
+					"RemoveAllEventConnectionsForTrigger": [
+						"Value",
+						"Start"
+					]
+				}
+			]
+		},
+		{
+			"SubEntityOperation": [
+				"47b8d4dc2c8b5887",
+				{
+					"AddEventConnection": [
+						"Value",
+						"In",
+						"cafec7a632e6c532"
+					]
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"cafec7a632e6c532",
+				{
+					"parent": "f46254390eeb2fe8",
+					"name": "TimerSimple_PoisonDelay",
+					"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"Delay time (ms)": {
+							"type": "int32",
+							"value": 30000
+						}
+					},
+					"events": { "Out": { "Start": ["6cf09e78421b8ffc"] } }
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}
