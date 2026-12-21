@@ -3,7 +3,7 @@
   "version": "1.1.1",
   "id": "Charc0al.SlowPoisons",
   "name": "Slow Poisons",
-  "description": "Delays the effects of various poisons on NPCs. Can select which types of poison this applies to.",
+  "description": "Optionally delays the effects of lethal, sedative, and/or emetic poisons. Can select which types of poison this applies to.",
   "authors": [
     "Charc0al"
   ],
