@@ -11,7 +11,6 @@
   "options": [
     {
       "name": "Lethal",
-      "tooltip": "30 second delay for lethal poisons",
       "type": "checkbox",
       "enabledByDefault": true,
       "contentFolders": [
@@ -20,7 +19,6 @@
     },
     {
       "name": "Emetic",
-      "tooltip": "30 second delay for emetic poisons",
       "type": "checkbox",
       "enabledByDefault": true,
       "contentFolders": [
@@ -29,7 +27,6 @@
     },
     {
       "name": "Sedative",
-      "tooltip": "30 second delay for sedative poisons",
       "type": "checkbox",
       "enabledByDefault": true,
       "contentFolders": [
