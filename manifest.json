@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "id": "Charc0al.SlowPoisons",
   "name": "Slow Poisons",
   "description": "Optionally delays the effects of lethal, sedative, and/or emetic poisons. Can select which types of poison this applies to.",
